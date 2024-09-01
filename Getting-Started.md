@@ -1,7 +1,7 @@
 This guide will get you a working Charlotte OS iso to use, first follow the [Developer Documentation](https://github.com/charlotte-os/charlotte-core/wiki/Developer-Documentation) so you can build the ISO then follow the rest of this guide.
 
 ## Using an emulator
-[use an emulator](https://github.com/charlotte-os/charlotte-core/wiki/Developer-Documentation#running-in-qemu) follow that guide if you want to run it in an emulator, if you want to run on real hardware continue reading.
+[Use an emulator](https://github.com/charlotte-os/charlotte-core/wiki/Developer-Documentation#running-in-qemu) follow that guide if you want to run it in an emulator, if you want to run on real hardware continue reading.
 
 ## Using Windows
 
