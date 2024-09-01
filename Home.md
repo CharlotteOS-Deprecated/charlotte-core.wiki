@@ -17,6 +17,5 @@ Navigating this wiki is straightforward:
   - [User Documentation](https://github.com/TheCharlotteProject/CharlotteCore/wiki/User-Documentation)
   - [Developer Documentation](https://github.com/TheCharlotteProject/CharlotteCore/wiki/Developer-Documentation)
   - [Community and Support](https://github.com/TheCharlotteProject/CharlotteCore/wiki/Community-and-Support)
-  - [Release Notes](https://github.com/TheCharlotteProject/CharlotteCore/wiki/Release-Notes)
 
 For the best experience, start with the [Getting Started](https://github.com/TheCharlotteProject/CharlotteCore/wiki/Getting-Started) section if you're new to Charlotte OS, or if you're a developer, dive into the [Developer Documentation](https://github.com/TheCharlotteProject/CharlotteCore/wiki/Developer-Documentation). We welcome feedback and contributions to help improve this wiki.
