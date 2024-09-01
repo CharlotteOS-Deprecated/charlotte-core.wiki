@@ -12,7 +12,7 @@ To build Charlotte OS from source, you will need:
 - **NASM**: The Netwide Assembler, a disassembler and assembler for the Intel x86 architecture. [NASM Download Page](https://www.nasm.us/).
 - **QEMU**: A generic and open-source machine emulator and virtualizer. [QEMU Download Instructions](https://www.qemu.org/download/).
 
-### Optional
+### Optional prerequisites
 
 - **KVM**: For Linux users, if you wish to use KVM to accelerate emulation, ensure that virtualization is enabled in your BIOS/UEFI settings.
 
