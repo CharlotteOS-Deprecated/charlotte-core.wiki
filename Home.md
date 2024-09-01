@@ -1,7 +1,6 @@
 # Welcome to the Charlotte OS Wiki!
 
-## Welcome Message
-Welcome to the Charlotte OS wiki! Here you will find all the documentation you need to use and contribute to Charlotte OS, an operating system built for simplicity and functionality.
+Welcome to the Charlotte OS wiki! You will find all the documentation you need to use and contribute to Charlotte OS, an operating system built for simplicity and functionality.
 
 ## Brief Description of Charlotte OS
 Charlotte OS is a user-centric operating system designed to be intuitive for the everyday user while providing powerful features for developers. It is built on principles of simplicity, security, and scalability.
