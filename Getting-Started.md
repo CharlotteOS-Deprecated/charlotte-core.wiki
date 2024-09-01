@@ -1,27 +1,35 @@
-This guide will walk you through the initial setup and building Charlotte OS from source. Ensure you have the necessary tools and environment ready before proceeding.
+This guide will get you a working Charlotte OS iso to use, first follow the [Developer Documentation](https://github.com/charlotte-os/charlotte-core/wiki/Developer-Documentation) so you can build the ISO then follow the rest of this guide.
 
-## Prerequisites
+## Using an emulator
+[use an emulator](https://github.com/charlotte-os/charlotte-core/wiki/Developer-Documentation#running-in-qemu) follow that guide if you want to run it in an emulator, if you want to run on real hardware continue reading.
 
-To build Charlotte OS from source, you will need:
+## Using Windows
 
-- **Rust Toolchain**: Installed via `rustup`. Visit [Rust's official site](https://www.rust-lang.org/tools/install) for installation instructions.
-- **NASM**: The Netwide Assembler, a disassembler and assembler for the Intel x86 architecture. [NASM Download Page](https://www.nasm.us/).
-- **QEMU**: A generic and open-source machine emulator and virtualizer. [QEMU Download Instructions](https://www.qemu.org/download/).
+First download [Rufus](https://rufus.ie/) and open it, copy the ISO from your WSL environment and flash it to your boot media with rufus once selecting the ISO. Then google your motherboard or laptop and how to boot from said boot media and do it, then you have booted into Charlotte OS.
 
-## Optional
+## Using linux
+This is far more easy to do, since you are now on linux, we have two methods to do.
 
-- **KVM**: For Linux users, if you wish to use KVM to accelerate emulation, ensure that virtualization is enabled in your BIOS/UEFI settings.
+### Using balenaEtcher
+Now since you are on linux this should be far more easy. First download and open [balenaEtcher](https://etcher.balena.io/) then select your ISO for Charlotte OS, and select your boot media to flash to and flash it, find out how to get into your boot menu (depends on your device/motherboard) and you should be done.
 
-## Building Charlotte OS
+### Using dd
+This is a far more risky method since you can wipe your main disk by accident, so first since you are on linux you likely already have dd installed so first make sure that your boot media is wiped and ready with a empty filesystem then run this command.
+```
+lsblk
+```
+This command will give you a list of /dev/ devices, once you do this, you need to select the one that you want to flash too (BE VERY CAREFUL IF YOU MESS UP THIS STEP YOU CAN BREAK YOUR PC AND BE FORCED TO REINSTALL YOUR OS!)
 
-Once you have the prerequisites installed, you can build Charlotte OS by running the following command in your terminal:
+Now that you have the decive and its block that you want to flash too, then to flash simply run this and replace the placeholder device (make sure to run as root or use sudo)
+the if is the input file
+and of is the output file in this case what you found when you ran lsblk
 
-```bash
-make build-x86_64-release
+This is the command for the release version
+```
+sudo dd if=charlotte_core-x86_64-debug.iso of=[REPLACE THIS WITH WHAT YOU FOUND WITH LSBLK]
 ```
 
-This command will compile the OS for a 64-bit x86 architecture in release mode.
-
-## Next Steps
-
-After building Charlotte OS, you can proceed to run it in QEMU or on real hardware.
+And for the debug version run this
+```
+sudo dd if=charlotte_core-x86_64-debug.iso of=[REPLACE THIS WITH WHAT YOU FOUND WITH LSBLK]
+```
