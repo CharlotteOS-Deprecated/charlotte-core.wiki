@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide will walk you through the initial setup and building Charlotte OS from source. Ensure you have the necessary tools and environment ready before proceeding.
 
 ## Prerequisites
