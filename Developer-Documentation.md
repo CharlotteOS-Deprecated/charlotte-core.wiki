@@ -4,6 +4,18 @@ If you want to contribute to the OS, fork the project, make your changes, and th
 
 ## Building the OS from Source
 
+### Prerequisites
+
+To build Charlotte OS from source, you will need:
+
+- **Rust Toolchain**: Installed via `rustup`. Visit [Rust's official site](https://www.rust-lang.org/tools/install) for installation instructions.
+- **NASM**: The Netwide Assembler, a disassembler and assembler for the Intel x86 architecture. [NASM Download Page](https://www.nasm.us/).
+- **QEMU**: A generic and open-source machine emulator and virtualizer. [QEMU Download Instructions](https://www.qemu.org/download/).
+
+### Optional
+
+- **KVM**: For Linux users, if you wish to use KVM to accelerate emulation, ensure that virtualization is enabled in your BIOS/UEFI settings.
+
 To obtain the latest build of the OS, you need to build it from the source. Use the following commands:
 
 For a release build (e.g., beta testing), use:
